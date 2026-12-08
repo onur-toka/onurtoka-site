@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://onurtoka.tr/sitemap.xml
